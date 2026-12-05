@@ -1,0 +1,1 @@
+export type { Department } from "@/features/department/types/department.type"

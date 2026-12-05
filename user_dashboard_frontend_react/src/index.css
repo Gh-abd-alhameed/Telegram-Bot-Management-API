@@ -1,0 +1,36 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #AF6E20 transparent;
+    /* لون المقبض ثم لون المسار */
+    /* transition: width 0.3s ease-out; */
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    /* عرض السكرول العمودي */
+    height: 8px;
+    /* ارتفاع السكرول الأفقي */
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #AF6E20;
+    /* أو درجة رمادية متناسقة */
+    border-radius: 8px;
+    /* جعل الحواف دائرية */
+    border: 2px solid transparent;
+    /* مسافة جمالية حول المقبض */
+    background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #F3AA59;
+}

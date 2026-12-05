@@ -1,0 +1,83 @@
+# Python cache / build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+!.env.example
+
+# IDE / editors / harness
+.vscode/*
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.log
+pytest_full_run.log
+
+# Local data / caches
+chroma_db_store/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend deps & builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+Thumbs.db
+
+# ============================================================
+!.vscode/extensions.json
+!api/
+!core/
+!db/
+!helper/
+!models/
+!services/
+!scripts/
+!tests/
+!alembic/
+!templates/
+
+!admin_dash/
+!user_dash/
+!admin_dashboard_frontend_react/
+!user_dashboard_frontend_react/
+!main.py
+!db.sql
+!requirements.txt
+!README.md
+!alembic.ini
+!app_logging.py
+!check_db.py
+!check_version.py
+# ============================================================
+laya_server/
+.opencode/
+project-specific/*
+project-specific/current-app/

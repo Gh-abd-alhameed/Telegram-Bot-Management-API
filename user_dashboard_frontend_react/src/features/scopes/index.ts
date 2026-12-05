@@ -1,0 +1,1 @@
+export type { ScopeType } from "@/features/scopes/types/scopes.type"
