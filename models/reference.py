@@ -453,7 +453,7 @@ class AiTrainingDatasets(Base):
     )  # Original file path or book link
     title: Mapped[str] = mapped_column(Text, nullable=False)
     content: Mapped[str] = mapped_column(Text, nullable=False)
-    content_vector: Mapped[any] = mapped_column(Vector(1024), nullable=True)
+    content_vector: Mapped[any] = mapped_column(Vector(384), nullable=True)
     doc_type: Mapped[str] = mapped_column(
         String(100), nullable=False
     )  # "text file", "word file"
