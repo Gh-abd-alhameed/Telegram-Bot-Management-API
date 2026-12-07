@@ -121,7 +121,8 @@ python -m scripts.bootstrap_admin
 uvicorn main:app --reload --host 127.0.0.1 --port 5000
 ```
 
-Visit `http://localhost:5000/docs` for the interactive Swagger UI.
+Visit `http://localhost:5000/admin` for the admin UI.
+Visit `http://localhost:5000/user` for the user UI.
 
 ## ⚙️ Configuration (.env)
 
