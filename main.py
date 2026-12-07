@@ -102,14 +102,14 @@ async def lifespan(app: FastAPI):
         "LOCAL_MODEL_PATH",
         "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     )
-    if model_path and os.path.isdir(model_path):
-        try:
-            embedding_service.initialize(model_path)
-            print(f"✅ Embedding model loaded from {model_path}")
-        except Exception as e:
-            print(f"⚠️ Failed to load embedding model: {e}")
-    else:
-        print(f"⚠️ LOCAL_MODEL_PATH not set or invalid: {model_path}")
+    # if model_path and os.path.isdir(model_path):
+    try:
+        embedding_service.initialize(model_path)
+        print(f"✅ Embedding model loaded from {model_path}")
+    except Exception as e:
+        print(f"⚠️ Failed to load embedding model: {e}")
+    # else:
+    #     print(f"⚠️ LOCAL_MODEL_PATH not set or invalid: {model_path}")
 
     # 🔴 Initialize Redis cache
     redis_url = os.getenv("REDIS_URL", "redis://localhost:6379/0")
