@@ -200,6 +200,7 @@ async def connect_server_ai(
         temperature=0.3,
         timeout=model.server.timeout_seconds or 30,
         max_completion_tokens=4096,
+        
     )
 
     @tool

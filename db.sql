@@ -225,7 +225,7 @@ CREATE TABLE ai_training_datasets (
 	source_url_or_path TEXT NOT NULL, 
 	title TEXT NOT NULL, 
 	content TEXT NOT NULL, 
-	content_vector VECTOR(1024), 
+	content_vector VECTOR(384), 
 	doc_type VARCHAR(100) NOT NULL, 
 	year INTEGER DEFAULT EXTRACT(YEAR FROM CURRENT_DATE) NOT NULL, 
 	chunk_index INTEGER DEFAULT '0' NOT NULL, 
